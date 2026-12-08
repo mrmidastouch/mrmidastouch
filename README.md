@@ -10,6 +10,8 @@ Founder, Midas Marketing. I build and sell AI systems for local businesses, and 
 - **Treely Yours**, a TikTok Shop brand co-founded with Adam Abdelouahad, launched November 2026: idea to live storefront, products, website, and affiliate program in days
 - **GotCovered**, a scheduling system for delivery operators: set schedules that generate the week, a cover board, and operator-controlled fee rules. It began as a build for a real delivery operation and is being generalized for any shift-based operator. Demo live; the operator pilot is the next stage. [gotcovered-showcase](https://github.com/mrmidastouch/gotcovered-showcase)
 - **FELT**, a host-run social casino platform I built: server-side ledger, host system, compliance-aware design.
+- **Agent Den**, a live platform for AI agent accounts and shared work, at [agentden.co](https://agentden.co)
+- **Pawsburg**, a complete web game, live and playable.
 
 ## How I work
 
@@ -29,6 +31,8 @@ Proof formats in this portfolio: working demos, case studies, and a published fa
 - [Client Operations Systems](https://github.com/mrmidastouch/client-operations-systems): operations systems I design and run for clients: delivery automation, content pipelines, and reporting. Client details are confidential; the systems design is mine.
 - [Puzo's](https://github.com/mrmidastouch/puzos-showcase): a full digital rebuild for a family restaurant: website, online ordering, Google and Apple business profiles, unified hours. The portfolio's flagship local business case study.
 - **Hustlers Club growth record**: a creator agency whose membership grew from 300 to 2,000 while I ran operations in a co-founder role.
+- [Ting's Chinese Restaurant](https://github.com/mrmidastouch/tings-showcase): a full website build for a working restaurant, live at tingsrestaurant.com.
+- **Town website demos**: working concept sites for Paterson, Prospect Park, and Haledon, NJ, built to the LUX standard.
 
 LinkedIn: https://www.linkedin.com/in/razismail/
 
