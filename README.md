@@ -33,6 +33,7 @@ Proof formats in this portfolio: working demos, case studies, and a published fa
 - **Hustlers Club growth record**: a creator agency whose membership grew from 300 to 2,000 while I ran operations in a co-founder role.
 - [Ting's Chinese Restaurant](https://github.com/mrmidastouch/tings-showcase): a full website build for a working restaurant, live at tingsrestaurant.com.
 - **Town website demos**: working concept sites for Paterson, Prospect Park, and Haledon, NJ, built to the LUX standard.
+- [Supplier Front Door demo](https://supplier-demo.raziismail.com): a supplier intake workflow demo, live on my own domain.
 
 LinkedIn: https://www.linkedin.com/in/razismail/
 
